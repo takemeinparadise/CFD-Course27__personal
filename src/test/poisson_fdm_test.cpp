@@ -130,7 +130,7 @@ TEST_CASE("Poisson 1D solver, Finite Difference Method", "[poisson1-fdm]") {
     };
 
     // loop over n_cells value
-    for (size_t n_cells: {10, 20, 50, 100, 200, 500, 1000}) {
+    for (size_t n_cells: {10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000, 500000, 1000000, 1500000, 3000000}) {
         // build test solver
         Problem problem(n_cells);
 
@@ -138,7 +138,7 @@ TEST_CASE("Poisson 1D solver, Finite Difference Method", "[poisson1-fdm]") {
         double n2 = problem.solve();
 
         // save into poisson1_ncells={n_cells}.vtk
-        problem.save_vtk(std::format("poisson1_fdm_n={}.vtk", n_cells));
+        problem.save_vtk(std::format("/app/results/task_lec2_3_1/point 1/poisson1_fdm_n={}.vtk", n_cells));
 
         // print (N_CELLS, NORM2) table entry
         std::cout << n_cells << " " << n2 << std::endl;
