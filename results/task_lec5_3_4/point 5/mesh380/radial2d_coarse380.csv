@@ -1,0 +1,4 @@
+variant,target_cells,actual_cells,L2
+arithmetic,380,389,0.0226617504749472
+harmonic,380,389,0.0112630141191063
+harmonic_log,380,389,0.01020651744767377
