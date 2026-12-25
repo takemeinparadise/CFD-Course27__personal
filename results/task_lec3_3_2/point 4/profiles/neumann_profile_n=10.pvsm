@@ -1,0 +1,2866 @@
+<GenericParaViewApplication>
+  <ServerManagerState version="6.2.0">
+    <Proxy group="animation" type="AnimationScene" id="263" servers="16">
+      <Property name="AnimationTime" id="263.AnimationTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="Cues" id="263.Cues" number_of_elements="1">
+        <Proxy value="265"/>
+        <Domain name="groups" id="263.Cues.groups"/>
+      </Property>
+      <Property name="EndTime" id="263.EndTime" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="ForceDisableCaching" id="263.ForceDisableCaching" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="263.ForceDisableCaching.bool"/>
+      </Property>
+      <Property name="FramesPerTimestep" id="263.FramesPerTimestep" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="range" id="263.FramesPerTimestep.range"/>
+      </Property>
+      <Property name="GoToFirst" id="263.GoToFirst"/>
+      <Property name="GoToLast" id="263.GoToLast"/>
+      <Property name="GoToNext" id="263.GoToNext"/>
+      <Property name="GoToPrevious" id="263.GoToPrevious"/>
+      <Property name="InPlay" id="263.InPlay">
+        <Domain name="bool" id="263.InPlay.bool"/>
+      </Property>
+      <Property name="LockEndTime" id="263.LockEndTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="263.LockEndTime.bool"/>
+      </Property>
+      <Property name="LockStartTime" id="263.LockStartTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="263.LockStartTime.bool"/>
+      </Property>
+      <Property name="Loop" id="263.Loop" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="263.Loop.bool"/>
+      </Property>
+      <Property name="NumberOfFrames" id="263.NumberOfFrames" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="range" id="263.NumberOfFrames.range"/>
+      </Property>
+      <Property name="Play" id="263.Play"/>
+      <Property name="PlayMode" id="263.PlayMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="263.PlayMode.enum">
+          <Entry value="0" text="Sequence"/>
+          <Entry value="2" text="Snap To TimeSteps"/>
+        </Domain>
+      </Property>
+      <Property name="Reverse" id="263.Reverse"/>
+      <Property name="StartTime" id="263.StartTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="Stop" id="263.Stop"/>
+      <Property name="Stride" id="263.Stride" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="range" id="263.Stride.range"/>
+      </Property>
+      <Property name="TimeKeeper" id="263.TimeKeeper" number_of_elements="1">
+        <Proxy value="256"/>
+      </Property>
+      <Property name="ViewModules" id="263.ViewModules" number_of_elements="2">
+        <Proxy value="282"/>
+        <Proxy value="284"/>
+        <Domain name="groups" id="263.ViewModules.groups"/>
+      </Property>
+    </Proxy>
+    <Proxy group="animation" type="TimeAnimationCue" id="265" servers="16">
+      <Property name="AnimatedDomainName" id="265.AnimatedDomainName" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="AnimatedElement" id="265.AnimatedElement" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="AnimatedPropertyName" id="265.AnimatedPropertyName" number_of_elements="1">
+        <Element index="0" value="Time"/>
+      </Property>
+      <Property name="AnimatedProxy" id="265.AnimatedProxy" number_of_elements="1">
+        <Proxy value="256"/>
+        <Domain name="groups" id="265.AnimatedProxy.groups"/>
+      </Property>
+      <Property name="Enabled" id="265.Enabled" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="265.Enabled.bool"/>
+      </Property>
+      <Property name="EndTime" id="265.EndTime" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="KeyFrames" id="265.KeyFrames">
+        <Domain name="groups" id="265.KeyFrames.groups"/>
+      </Property>
+      <Property name="LastAddedKeyFrameIndex" id="265.LastAddedKeyFrameIndex"/>
+      <Property name="StartTime" id="265.StartTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="TimeMode" id="265.TimeMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="265.TimeMode.enum">
+          <Entry value="0" text="Normalized"/>
+          <Entry value="1" text="Relative"/>
+        </Domain>
+      </Property>
+      <Property name="UseAnimationTime" id="265.UseAnimationTime" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="265.UseAnimationTime.bool"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="ViewLayout" id="279" servers="20">
+      <Property name="PreviewMode" id="279.PreviewMode" number_of_elements="2">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+      </Property>
+      <Property name="SeparatorColor" id="279.SeparatorColor" number_of_elements="3">
+        <Element index="0" value="0.937"/>
+        <Element index="1" value="0.922"/>
+        <Element index="2" value="0.906"/>
+        <Domain name="range" id="279.SeparatorColor.range"/>
+      </Property>
+      <Property name="SeparatorWidth" id="279.SeparatorWidth" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="range" id="279.SeparatorWidth.range"/>
+      </Property>
+      <Layout number_of_elements="3">
+        <Item direction="2" fraction="0.5" view="0"/>
+        <Item direction="0" fraction="0.5" view="282"/>
+        <Item direction="0" fraction="0.5" view="284"/>
+      </Layout>
+    </Proxy>
+    <Proxy group="materials" type="MaterialLibrary" id="261" servers="21">
+      <Property name="LoadMaterials" id="261.LoadMaterials" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="309" servers="16">
+      <Property name="Source" id="309.Source" number_of_elements="1">
+        <Proxy value="297"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="332" servers="16">
+      <Property name="Source" id="332.Source" number_of_elements="1">
+        <Proxy value="321"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="355" servers="16">
+      <Property name="Source" id="355.Source" number_of_elements="1">
+        <Proxy value="344"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="423" servers="16">
+      <Property name="Source" id="423.Source" number_of_elements="1">
+        <Proxy value="412"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="435" servers="16">
+      <Property name="Source" id="435.Source" number_of_elements="1">
+        <Proxy value="424"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="447" servers="16">
+      <Property name="Source" id="447.Source" number_of_elements="1">
+        <Proxy value="436"/>
+      </Property>
+    </Proxy>
+    <Proxy group="misc" type="RepresentationAnimationHelper" id="492" servers="16">
+      <Property name="Source" id="492.Source" number_of_elements="1">
+        <Proxy value="481"/>
+      </Property>
+    </Proxy>
+    <Proxy group="representations" type="XYChartRepresentation" id="367" servers="21">
+      <Property name="ArraySelectionMode" id="367.ArraySelectionMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="367.ArraySelectionMode.enum">
+          <Entry value="0" text="Merged Blocks"/>
+          <Entry value="1" text="Individual Blocks"/>
+        </Domain>
+      </Property>
+      <Property name="Assembly" id="367.Assembly" number_of_elements="1">
+        <Element index="0" value=""/>
+        <Domain name="data_assembly" id="367.Assembly.data_assembly"/>
+      </Property>
+      <Property name="AttributeType" id="367.AttributeType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="367.AttributeType.enum">
+          <Entry value="0" text="Point Data"/>
+          <Entry value="1" text="Cell Data"/>
+          <Entry value="2" text="Field Data"/>
+        </Domain>
+      </Property>
+      <Property name="BlockSelectors" id="367.BlockSelectors" number_of_elements="1">
+        <Element index="0" value="/"/>
+        <Domain name="data_assembly" id="367.BlockSelectors.data_assembly"/>
+      </Property>
+      <Property name="Color" id="367.Color" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="367.Color.range"/>
+      </Property>
+      <Property name="Input" id="367.Input" number_of_elements="1">
+        <Proxy value="344" output_port="0"/>
+        <Domain name="input_type" id="367.Input.input_type"/>
+      </Property>
+      <Property name="LastPresetName" id="367.LastPresetName" number_of_elements="1">
+        <Element index="0" value="Spectrum"/>
+      </Property>
+      <Property name="PlaceHolderDataType" id="367.PlaceHolderDataType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="data_type_query" id="367.PlaceHolderDataType.data_type_query"/>
+      </Property>
+      <Property name="SeriesColor" id="367.SeriesColor" number_of_elements="4">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="0.07"/>
+        <Element index="2" value="0.4"/>
+        <Element index="3" value="0.8"/>
+        <Domain name="array_list" id="367.SeriesColor.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabel" id="367.SeriesLabel" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="Initial u = 0"/>
+        <Domain name="array_list" id="367.SeriesLabel.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabelPrefix" id="367.SeriesLabelPrefix" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="SeriesLineStyle" id="367.SeriesLineStyle" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="1"/>
+        <Domain name="array_list" id="367.SeriesLineStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLineThickness" id="367.SeriesLineThickness" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="2"/>
+        <Domain name="array_list" id="367.SeriesLineThickness.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerSize" id="367.SeriesMarkerSize" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="4"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="4"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="4"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="4"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="4"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="4"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="4"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="4"/>
+        <Domain name="array_list" id="367.SeriesMarkerSize.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerStyle" id="367.SeriesMarkerStyle" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="367.SeriesMarkerStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesOpacity" id="367.SeriesOpacity" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="1.0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="1.0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="1.0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="1.0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="1.0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="1.0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1.0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="1.0"/>
+        <Domain name="array_list" id="367.SeriesOpacity.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesPlotCorner" id="367.SeriesPlotCorner" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="367.SeriesPlotCorner.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesVisibility" id="367.SeriesVisibility" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="367.SeriesVisibility.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="ShowBlockName" id="367.ShowBlockName" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="367.ShowBlockName.bool"/>
+      </Property>
+      <Property name="UseIndexForXAxis" id="367.UseIndexForXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="367.UseIndexForXAxis.bool"/>
+      </Property>
+      <Property name="Visibility" id="367.Visibility" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="367.Visibility.bool"/>
+      </Property>
+      <Property name="XArrayName" id="367.XArrayName" number_of_elements="1">
+        <Element index="0" value="arc_length"/>
+        <Domain name="array_list" id="367.XArrayName.array_list">
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="Points_Magnitude"/>
+        </Domain>
+      </Property>
+    </Proxy>
+    <Proxy group="representations" type="XYChartRepresentation" id="400" servers="21">
+      <Property name="ArraySelectionMode" id="400.ArraySelectionMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="400.ArraySelectionMode.enum">
+          <Entry value="0" text="Merged Blocks"/>
+          <Entry value="1" text="Individual Blocks"/>
+        </Domain>
+      </Property>
+      <Property name="Assembly" id="400.Assembly" number_of_elements="1">
+        <Element index="0" value=""/>
+        <Domain name="data_assembly" id="400.Assembly.data_assembly"/>
+      </Property>
+      <Property name="AttributeType" id="400.AttributeType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="400.AttributeType.enum">
+          <Entry value="0" text="Point Data"/>
+          <Entry value="1" text="Cell Data"/>
+          <Entry value="2" text="Field Data"/>
+        </Domain>
+      </Property>
+      <Property name="BlockSelectors" id="400.BlockSelectors" number_of_elements="1">
+        <Element index="0" value="/"/>
+        <Domain name="data_assembly" id="400.BlockSelectors.data_assembly"/>
+      </Property>
+      <Property name="Color" id="400.Color" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="400.Color.range"/>
+      </Property>
+      <Property name="Input" id="400.Input" number_of_elements="1">
+        <Proxy value="344" output_port="0"/>
+        <Domain name="input_type" id="400.Input.input_type"/>
+      </Property>
+      <Property name="LastPresetName" id="400.LastPresetName" number_of_elements="1">
+        <Element index="0" value="Spectrum"/>
+      </Property>
+      <Property name="PlaceHolderDataType" id="400.PlaceHolderDataType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="data_type_query" id="400.PlaceHolderDataType.data_type_query"/>
+      </Property>
+      <Property name="SeriesColor" id="400.SeriesColor" number_of_elements="4">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="0.07"/>
+        <Element index="2" value="0.4"/>
+        <Element index="3" value="0.8"/>
+        <Domain name="array_list" id="400.SeriesColor.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabel" id="400.SeriesLabel" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="Initial u = 0"/>
+        <Domain name="array_list" id="400.SeriesLabel.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabelPrefix" id="400.SeriesLabelPrefix" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="SeriesLineStyle" id="400.SeriesLineStyle" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="1"/>
+        <Domain name="array_list" id="400.SeriesLineStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLineThickness" id="400.SeriesLineThickness" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="3"/>
+        <Domain name="array_list" id="400.SeriesLineThickness.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerSize" id="400.SeriesMarkerSize" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="4"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="4"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="4"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="4"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="4"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="4"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="4"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="4"/>
+        <Domain name="array_list" id="400.SeriesMarkerSize.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerStyle" id="400.SeriesMarkerStyle" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="400.SeriesMarkerStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesOpacity" id="400.SeriesOpacity" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="1.0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="1.0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="1.0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="1.0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="1.0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="1.0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1.0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="1.0"/>
+        <Domain name="array_list" id="400.SeriesOpacity.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesPlotCorner" id="400.SeriesPlotCorner" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="400.SeriesPlotCorner.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesVisibility" id="400.SeriesVisibility" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="400.SeriesVisibility.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="ShowBlockName" id="400.ShowBlockName" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="400.ShowBlockName.bool"/>
+      </Property>
+      <Property name="UseIndexForXAxis" id="400.UseIndexForXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="400.UseIndexForXAxis.bool"/>
+      </Property>
+      <Property name="Visibility" id="400.Visibility" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="400.Visibility.bool"/>
+      </Property>
+      <Property name="XArrayName" id="400.XArrayName" number_of_elements="1">
+        <Element index="0" value="arc_length"/>
+        <Domain name="array_list" id="400.XArrayName.array_list">
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="Points_Magnitude"/>
+        </Domain>
+      </Property>
+    </Proxy>
+    <Proxy group="representations" type="XYChartRepresentation" id="459" servers="21">
+      <Property name="ArraySelectionMode" id="459.ArraySelectionMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="459.ArraySelectionMode.enum">
+          <Entry value="0" text="Merged Blocks"/>
+          <Entry value="1" text="Individual Blocks"/>
+        </Domain>
+      </Property>
+      <Property name="Assembly" id="459.Assembly" number_of_elements="1">
+        <Element index="0" value=""/>
+        <Domain name="data_assembly" id="459.Assembly.data_assembly"/>
+      </Property>
+      <Property name="AttributeType" id="459.AttributeType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="459.AttributeType.enum">
+          <Entry value="0" text="Point Data"/>
+          <Entry value="1" text="Cell Data"/>
+          <Entry value="2" text="Field Data"/>
+        </Domain>
+      </Property>
+      <Property name="BlockSelectors" id="459.BlockSelectors" number_of_elements="1">
+        <Element index="0" value="/"/>
+        <Domain name="data_assembly" id="459.BlockSelectors.data_assembly"/>
+      </Property>
+      <Property name="Color" id="459.Color" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="459.Color.range"/>
+      </Property>
+      <Property name="Input" id="459.Input" number_of_elements="1">
+        <Proxy value="436" output_port="0"/>
+        <Domain name="input_type" id="459.Input.input_type"/>
+      </Property>
+      <Property name="LastPresetName" id="459.LastPresetName" number_of_elements="1">
+        <Element index="0" value="Spectrum"/>
+      </Property>
+      <Property name="PlaceHolderDataType" id="459.PlaceHolderDataType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="data_type_query" id="459.PlaceHolderDataType.data_type_query"/>
+      </Property>
+      <Property name="SeriesColor" id="459.SeriesColor" number_of_elements="4">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.36"/>
+        <Element index="3" value="0.08"/>
+        <Domain name="array_list" id="459.SeriesColor.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabel" id="459.SeriesLabel" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="Initial u = 100"/>
+        <Domain name="array_list" id="459.SeriesLabel.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabelPrefix" id="459.SeriesLabelPrefix" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="SeriesLineStyle" id="459.SeriesLineStyle" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="1"/>
+        <Domain name="array_list" id="459.SeriesLineStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLineThickness" id="459.SeriesLineThickness" number_of_elements="2">
+        <Element index="0" value="numerical"/>
+        <Element index="1" value="2"/>
+        <Domain name="array_list" id="459.SeriesLineThickness.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerSize" id="459.SeriesMarkerSize" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="4"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="4"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="4"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="4"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="4"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="4"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="4"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="4"/>
+        <Domain name="array_list" id="459.SeriesMarkerSize.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerStyle" id="459.SeriesMarkerStyle" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="459.SeriesMarkerStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesOpacity" id="459.SeriesOpacity" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="1.0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="1.0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="1.0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="1.0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="1.0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="1.0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1.0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="1.0"/>
+        <Domain name="array_list" id="459.SeriesOpacity.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesPlotCorner" id="459.SeriesPlotCorner" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="459.SeriesPlotCorner.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesVisibility" id="459.SeriesVisibility" number_of_elements="16">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1"/>
+        <Element index="14" value="vtkValidPointMask"/>
+        <Element index="15" value="0"/>
+        <Domain name="array_list" id="459.SeriesVisibility.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="ShowBlockName" id="459.ShowBlockName" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="459.ShowBlockName.bool"/>
+      </Property>
+      <Property name="UseIndexForXAxis" id="459.UseIndexForXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="459.UseIndexForXAxis.bool"/>
+      </Property>
+      <Property name="Visibility" id="459.Visibility" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="459.Visibility.bool"/>
+      </Property>
+      <Property name="XArrayName" id="459.XArrayName" number_of_elements="1">
+        <Element index="0" value="arc_length"/>
+        <Domain name="array_list" id="459.XArrayName.array_list">
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="vtkValidPointMask"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="Points_Magnitude"/>
+        </Domain>
+      </Property>
+    </Proxy>
+    <Proxy group="representations" type="XYChartRepresentation" id="504" servers="21">
+      <Property name="ArraySelectionMode" id="504.ArraySelectionMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="504.ArraySelectionMode.enum">
+          <Entry value="0" text="Merged Blocks"/>
+          <Entry value="1" text="Individual Blocks"/>
+        </Domain>
+      </Property>
+      <Property name="Assembly" id="504.Assembly" number_of_elements="1">
+        <Element index="0" value=""/>
+        <Domain name="data_assembly" id="504.Assembly.data_assembly"/>
+      </Property>
+      <Property name="AttributeType" id="504.AttributeType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="504.AttributeType.enum">
+          <Entry value="0" text="Point Data"/>
+          <Entry value="1" text="Cell Data"/>
+          <Entry value="2" text="Field Data"/>
+        </Domain>
+      </Property>
+      <Property name="BlockSelectors" id="504.BlockSelectors" number_of_elements="1">
+        <Element index="0" value="/"/>
+        <Domain name="data_assembly" id="504.BlockSelectors.data_assembly"/>
+      </Property>
+      <Property name="Color" id="504.Color" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="504.Color.range"/>
+      </Property>
+      <Property name="Input" id="504.Input" number_of_elements="1">
+        <Proxy value="481" output_port="0"/>
+        <Domain name="input_type" id="504.Input.input_type"/>
+      </Property>
+      <Property name="LastPresetName" id="504.LastPresetName" number_of_elements="1">
+        <Element index="0" value="Spectrum"/>
+      </Property>
+      <Property name="PlaceHolderDataType" id="504.PlaceHolderDataType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="data_type_query" id="504.PlaceHolderDataType.data_type_query"/>
+      </Property>
+      <Property name="SeriesColor" id="504.SeriesColor" number_of_elements="4">
+        <Element index="0" value="shift_removed"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.36"/>
+        <Element index="3" value="0.08"/>
+        <Domain name="array_list" id="504.SeriesColor.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabel" id="504.SeriesLabel" number_of_elements="2">
+        <Element index="0" value="shift_removed"/>
+        <Element index="1" value="Initial u = 100, shifted -100"/>
+        <Domain name="array_list" id="504.SeriesLabel.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLabelPrefix" id="504.SeriesLabelPrefix" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="SeriesLineStyle" id="504.SeriesLineStyle" number_of_elements="2">
+        <Element index="0" value="shift_removed"/>
+        <Element index="1" value="2"/>
+        <Domain name="array_list" id="504.SeriesLineStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesLineThickness" id="504.SeriesLineThickness" number_of_elements="2">
+        <Element index="0" value="shift_removed"/>
+        <Element index="1" value="1"/>
+        <Domain name="array_list" id="504.SeriesLineThickness.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerSize" id="504.SeriesMarkerSize" number_of_elements="18">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="4"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="4"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="4"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="4"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="4"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="4"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="4"/>
+        <Element index="14" value="shift_removed"/>
+        <Element index="15" value="4"/>
+        <Element index="16" value="vtkValidPointMask"/>
+        <Element index="17" value="4"/>
+        <Domain name="array_list" id="504.SeriesMarkerSize.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesMarkerStyle" id="504.SeriesMarkerStyle" number_of_elements="18">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="shift_removed"/>
+        <Element index="15" value="0"/>
+        <Element index="16" value="vtkValidPointMask"/>
+        <Element index="17" value="0"/>
+        <Domain name="array_list" id="504.SeriesMarkerStyle.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesOpacity" id="504.SeriesOpacity" number_of_elements="18">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="1.0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="1.0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="1.0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="1.0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="1.0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="1.0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="1.0"/>
+        <Element index="14" value="shift_removed"/>
+        <Element index="15" value="1.0"/>
+        <Element index="16" value="vtkValidPointMask"/>
+        <Element index="17" value="1.0"/>
+        <Domain name="array_list" id="504.SeriesOpacity.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesPlotCorner" id="504.SeriesPlotCorner" number_of_elements="18">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="shift_removed"/>
+        <Element index="15" value="0"/>
+        <Element index="16" value="vtkValidPointMask"/>
+        <Element index="17" value="0"/>
+        <Domain name="array_list" id="504.SeriesPlotCorner.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="SeriesVisibility" id="504.SeriesVisibility" number_of_elements="18">
+        <Element index="0" value="Points_Magnitude"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="Points_X"/>
+        <Element index="3" value="0"/>
+        <Element index="4" value="Points_Y"/>
+        <Element index="5" value="0"/>
+        <Element index="6" value="Points_Z"/>
+        <Element index="7" value="0"/>
+        <Element index="8" value="arc_length"/>
+        <Element index="9" value="0"/>
+        <Element index="10" value="exact"/>
+        <Element index="11" value="0"/>
+        <Element index="12" value="numerical"/>
+        <Element index="13" value="0"/>
+        <Element index="14" value="shift_removed"/>
+        <Element index="15" value="1"/>
+        <Element index="16" value="vtkValidPointMask"/>
+        <Element index="17" value="0"/>
+        <Domain name="array_list" id="504.SeriesVisibility.array_list">
+          <String text="Points_Magnitude"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+        </Domain>
+      </Property>
+      <Property name="ShowBlockName" id="504.ShowBlockName" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="504.ShowBlockName.bool"/>
+      </Property>
+      <Property name="UseIndexForXAxis" id="504.UseIndexForXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="504.UseIndexForXAxis.bool"/>
+      </Property>
+      <Property name="Visibility" id="504.Visibility" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="504.Visibility.bool"/>
+      </Property>
+      <Property name="XArrayName" id="504.XArrayName" number_of_elements="1">
+        <Element index="0" value="arc_length"/>
+        <Domain name="array_list" id="504.XArrayName.array_list">
+          <String text="arc_length"/>
+          <String text="exact"/>
+          <String text="numerical"/>
+          <String text="shift_removed"/>
+          <String text="vtkValidPointMask"/>
+          <String text="Points_X"/>
+          <String text="Points_Y"/>
+          <String text="Points_Z"/>
+          <String text="Points_Magnitude"/>
+        </Domain>
+      </Property>
+    </Proxy>
+    <Proxy group="settings" type="ColorPalette" id="267" servers="21">
+      <Property name="BackgroundColor" id="267.BackgroundColor" number_of_elements="3">
+        <Element index="0" value="0.384313725"/>
+        <Element index="1" value="0.364705882"/>
+        <Element index="2" value="0.352941176"/>
+        <Domain name="range" id="267.BackgroundColor.range"/>
+      </Property>
+      <Property name="BackgroundColor2" id="267.BackgroundColor2" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0.16"/>
+        <Domain name="range" id="267.BackgroundColor2.range"/>
+      </Property>
+      <Property name="BackgroundColorMode" id="267.BackgroundColorMode" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="267.BackgroundColorMode.enum">
+          <Entry value="0" text="Single Color"/>
+          <Entry value="1" text="Gradient"/>
+        </Domain>
+      </Property>
+      <Property name="BorderColor" id="267.BorderColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.BorderColor.range"/>
+      </Property>
+      <Property name="EdgeColor" id="267.EdgeColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0.5"/>
+        <Domain name="range" id="267.EdgeColor.range"/>
+      </Property>
+      <Property name="ForegroundColor" id="267.ForegroundColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="1"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.ForegroundColor.range"/>
+      </Property>
+      <Property name="InteractiveSelectionColor" id="267.InteractiveSelectionColor" number_of_elements="3">
+        <Element index="0" value="0.5"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.InteractiveSelectionColor.range"/>
+      </Property>
+      <Property name="InteractiveWidgetColor" id="267.InteractiveWidgetColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="1"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="267.InteractiveWidgetColor.range"/>
+      </Property>
+      <Property name="LoadPalette" id="267.LoadPalette"/>
+      <Property name="SelectionColor" id="267.SelectionColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.SelectionColor.range"/>
+      </Property>
+      <Property name="SurfaceColor" id="267.SurfaceColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="1"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.SurfaceColor.range"/>
+      </Property>
+      <Property name="TextAnnotationColor" id="267.TextAnnotationColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="1"/>
+        <Element index="2" value="1"/>
+        <Domain name="range" id="267.TextAnnotationColor.range"/>
+      </Property>
+      <Property name="WidgetColor" id="267.WidgetColor" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="267.WidgetColor.range"/>
+      </Property>
+    </Proxy>
+    <Proxy group="filters" type="CellDataToPointData" id="321" servers="1">
+      <Property name="CellDataArrays" id="321.CellDataArrays">
+        <Domain name="array_list" id="321.CellDataArrays.array_list">
+          <String text="exact"/>
+          <String text="numerical"/>
+        </Domain>
+      </Property>
+      <Property name="Input" id="321.Input" number_of_elements="1">
+        <Proxy value="297" output_port="0"/>
+        <Domain name="groups" id="321.Input.groups"/>
+        <Domain name="input_array" id="321.Input.input_array"/>
+        <Domain name="input_type" id="321.Input.input_type"/>
+      </Property>
+      <Property name="PassCellData" id="321.PassCellData" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="321.PassCellData.bool"/>
+      </Property>
+      <Property name="PieceInvariant" id="321.PieceInvariant" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="321.PieceInvariant.bool"/>
+      </Property>
+      <Property name="ProcessAllArrays" id="321.ProcessAllArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="321.ProcessAllArrays.bool"/>
+      </Property>
+    </Proxy>
+    <Proxy group="filters" type="CellDataToPointData" id="424" servers="1">
+      <Property name="CellDataArrays" id="424.CellDataArrays">
+        <Domain name="array_list" id="424.CellDataArrays.array_list">
+          <String text="exact"/>
+          <String text="numerical"/>
+        </Domain>
+      </Property>
+      <Property name="Input" id="424.Input" number_of_elements="1">
+        <Proxy value="412" output_port="0"/>
+        <Domain name="groups" id="424.Input.groups"/>
+        <Domain name="input_array" id="424.Input.input_array"/>
+        <Domain name="input_type" id="424.Input.input_type"/>
+      </Property>
+      <Property name="PassCellData" id="424.PassCellData" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="424.PassCellData.bool"/>
+      </Property>
+      <Property name="PieceInvariant" id="424.PieceInvariant" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="424.PieceInvariant.bool"/>
+      </Property>
+      <Property name="ProcessAllArrays" id="424.ProcessAllArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="424.ProcessAllArrays.bool"/>
+      </Property>
+    </Proxy>
+    <Proxy group="filters" type="ProbeLine" id="344" servers="1">
+      <Property name="ComputeTolerance" id="344.ComputeTolerance" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="344.ComputeTolerance.bool"/>
+      </Property>
+      <Property name="Input" id="344.Input" number_of_elements="1">
+        <Proxy value="321" output_port="0"/>
+        <Domain name="groups" id="344.Input.groups"/>
+        <Domain name="input_array" id="344.Input.input_array"/>
+        <Domain name="input_type" id="344.Input.input_type"/>
+      </Property>
+      <Property name="PassCellArrays" id="344.PassCellArrays" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="344.PassCellArrays.bool"/>
+      </Property>
+      <Property name="PassFieldArrays" id="344.PassFieldArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="344.PassFieldArrays.bool"/>
+      </Property>
+      <Property name="PassPartialArrays" id="344.PassPartialArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="344.PassPartialArrays.bool"/>
+      </Property>
+      <Property name="PassPointArrays" id="344.PassPointArrays" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="344.PassPointArrays.bool"/>
+      </Property>
+      <Property name="Point1" id="344.Point1" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0.5"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="344.Point1.range"/>
+      </Property>
+      <Property name="Point2" id="344.Point2" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0.5"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="344.Point2.range"/>
+      </Property>
+      <Property name="Resolution" id="344.Resolution" number_of_elements="1">
+        <Element index="0" value="200"/>
+      </Property>
+      <Property name="SamplingPattern" id="344.SamplingPattern" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="enum" id="344.SamplingPattern.enum">
+          <Entry value="0" text="Sample At Cell Boundaries"/>
+          <Entry value="1" text="Sample At Segment Centers"/>
+          <Entry value="2" text="Sample Uniformly"/>
+        </Domain>
+      </Property>
+      <Property name="Tolerance" id="344.Tolerance" number_of_elements="1">
+        <Element index="0" value="2.220446049250313e-16"/>
+        <Domain name="range" id="344.Tolerance.range"/>
+      </Property>
+    </Proxy>
+    <Proxy group="filters" type="ProbeLine" id="436" servers="1">
+      <Property name="ComputeTolerance" id="436.ComputeTolerance" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="436.ComputeTolerance.bool"/>
+      </Property>
+      <Property name="Input" id="436.Input" number_of_elements="1">
+        <Proxy value="424" output_port="0"/>
+        <Domain name="groups" id="436.Input.groups"/>
+        <Domain name="input_array" id="436.Input.input_array"/>
+        <Domain name="input_type" id="436.Input.input_type"/>
+      </Property>
+      <Property name="PassCellArrays" id="436.PassCellArrays" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="436.PassCellArrays.bool"/>
+      </Property>
+      <Property name="PassFieldArrays" id="436.PassFieldArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="436.PassFieldArrays.bool"/>
+      </Property>
+      <Property name="PassPartialArrays" id="436.PassPartialArrays" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="436.PassPartialArrays.bool"/>
+      </Property>
+      <Property name="PassPointArrays" id="436.PassPointArrays" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="436.PassPointArrays.bool"/>
+      </Property>
+      <Property name="Point1" id="436.Point1" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0.5"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="436.Point1.range"/>
+      </Property>
+      <Property name="Point2" id="436.Point2" number_of_elements="3">
+        <Element index="0" value="1"/>
+        <Element index="1" value="0.5"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="436.Point2.range"/>
+      </Property>
+      <Property name="Resolution" id="436.Resolution" number_of_elements="1">
+        <Element index="0" value="200"/>
+      </Property>
+      <Property name="SamplingPattern" id="436.SamplingPattern" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="enum" id="436.SamplingPattern.enum">
+          <Entry value="0" text="Sample At Cell Boundaries"/>
+          <Entry value="1" text="Sample At Segment Centers"/>
+          <Entry value="2" text="Sample Uniformly"/>
+        </Domain>
+      </Property>
+      <Property name="Tolerance" id="436.Tolerance" number_of_elements="1">
+        <Element index="0" value="2.220446049250313e-16"/>
+        <Domain name="range" id="436.Tolerance.range"/>
+      </Property>
+    </Proxy>
+    <Proxy group="filters" type="Calculator" id="481" servers="1">
+      <Property name="AttributeType" id="481.AttributeType" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="481.AttributeType.enum">
+          <Entry value="0" text="Point Data"/>
+          <Entry value="1" text="Cell Data"/>
+        </Domain>
+      </Property>
+      <Property name="CoordinateResults" id="481.CoordinateResults" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="481.CoordinateResults.bool"/>
+      </Property>
+      <Property name="Function" id="481.Function" number_of_elements="1">
+        <Element index="0" value="numerical-100"/>
+      </Property>
+      <Property name="FunctionParserType" id="481.FunctionParserType" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="Input" id="481.Input" number_of_elements="1">
+        <Proxy value="436" output_port="0"/>
+        <Domain name="groups" id="481.Input.groups"/>
+        <Domain name="input_array" id="481.Input.input_array"/>
+        <Domain name="input_type" id="481.Input.input_type"/>
+      </Property>
+      <Property name="ReplaceInvalidValues" id="481.ReplaceInvalidValues" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="481.ReplaceInvalidValues.bool"/>
+      </Property>
+      <Property name="ReplacementValue" id="481.ReplacementValue" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="481.ReplacementValue.range"/>
+      </Property>
+      <Property name="ResultArrayName" id="481.ResultArrayName" number_of_elements="1">
+        <Element index="0" value="shift_removed"/>
+      </Property>
+      <Property name="ResultArrayType" id="481.ResultArrayType" number_of_elements="1">
+        <Element index="0" value="11"/>
+        <Domain name="enum" id="481.ResultArrayType.enum">
+          <Entry value="2" text="Char"/>
+          <Entry value="15" text="Signed Char"/>
+          <Entry value="3" text="Unsigned Char"/>
+          <Entry value="4" text="Short"/>
+          <Entry value="5" text="Unsigned Short"/>
+          <Entry value="6" text="Int"/>
+          <Entry value="7" text="Unsigned Int"/>
+          <Entry value="8" text="Long"/>
+          <Entry value="9" text="Unsigned Long"/>
+          <Entry value="10" text="Float"/>
+          <Entry value="11" text="Double"/>
+          <Entry value="12" text="Id Type"/>
+        </Domain>
+      </Property>
+      <Property name="ResultNormals" id="481.ResultNormals" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="481.ResultNormals.bool"/>
+      </Property>
+      <Property name="ResultTCoords" id="481.ResultTCoords" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="481.ResultTCoords.bool"/>
+      </Property>
+    </Proxy>
+    <Proxy group="sources" type="LegacyVTKFileReader" id="297" servers="1">
+      <Property name="FileNameInfo" id="297.FileNameInfo" number_of_elements="1">
+        <Element index="0" value="results/task_lec3_3_2/point 4/poisson2_fvm_neumann_initial0_n=10.vtk"/>
+      </Property>
+      <Property name="FileNames" id="297.FileNames" number_of_elements="1">
+        <Element index="0" value="results/task_lec3_3_2/point 4/poisson2_fvm_neumann_initial0_n=10.vtk"/>
+        <Domain name="files" id="297.FileNames.files"/>
+      </Property>
+      <Property name="TimestepValues" id="297.TimestepValues"/>
+    </Proxy>
+    <Proxy group="sources" type="LegacyVTKFileReader" id="412" servers="1">
+      <Property name="FileNameInfo" id="412.FileNameInfo" number_of_elements="1">
+        <Element index="0" value="results/task_lec3_3_2/point 4/poisson2_fvm_neumann_initial100_n=10.vtk"/>
+      </Property>
+      <Property name="FileNames" id="412.FileNames" number_of_elements="1">
+        <Element index="0" value="results/task_lec3_3_2/point 4/poisson2_fvm_neumann_initial100_n=10.vtk"/>
+        <Domain name="files" id="412.FileNames.files"/>
+      </Property>
+      <Property name="TimestepValues" id="412.TimestepValues"/>
+    </Proxy>
+    <Proxy group="misc" type="TimeKeeper" id="256" servers="16">
+      <Property name="SuppressedTimeSources" id="256.SuppressedTimeSources"/>
+      <Property name="Time" id="256.Time" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="256.Time.range"/>
+      </Property>
+      <Property name="TimeLabel" id="256.TimeLabel" number_of_elements="1">
+        <Element index="0" value="Time"/>
+      </Property>
+      <Property name="TimeRange" id="256.TimeRange" number_of_elements="2">
+        <Element index="0" value="0"/>
+        <Element index="1" value="1"/>
+      </Property>
+      <Property name="TimeSources" id="256.TimeSources" number_of_elements="7">
+        <Proxy value="297"/>
+        <Proxy value="321"/>
+        <Proxy value="344"/>
+        <Proxy value="412"/>
+        <Proxy value="424"/>
+        <Proxy value="436"/>
+        <Proxy value="481"/>
+      </Property>
+      <Property name="TimestepValues" id="256.TimestepValues"/>
+      <Property name="Views" id="256.Views" number_of_elements="2">
+        <Proxy value="282"/>
+        <Proxy value="284"/>
+      </Property>
+    </Proxy>
+    <Proxy group="views" type="XYChartView" id="282" servers="21">
+      <Property name="BottomAxisColor" id="282.BottomAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.BottomAxisColor.range"/>
+      </Property>
+      <Property name="BottomAxisGridColor" id="282.BottomAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="282.BottomAxisGridColor.range"/>
+      </Property>
+      <Property name="BottomAxisLabelBold" id="282.BottomAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisLabelBold.bool"/>
+      </Property>
+      <Property name="BottomAxisLabelColor" id="282.BottomAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.BottomAxisLabelColor.range"/>
+      </Property>
+      <Property name="BottomAxisLabelFontFamily" id="282.BottomAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.BottomAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisLabelFontFile" id="282.BottomAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="BottomAxisLabelFontSize" id="282.BottomAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="BottomAxisLabelItalic" id="282.BottomAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="BottomAxisLabelNotation" id="282.BottomAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="282.BottomAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisLabelPrecision" id="282.BottomAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="282.BottomAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="BottomAxisLabels" id="282.BottomAxisLabels"/>
+      <Property name="BottomAxisLogScale" id="282.BottomAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisLogScale.bool"/>
+      </Property>
+      <Property name="BottomAxisRangeMaximum" id="282.BottomAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="BottomAxisRangeMinimum" id="282.BottomAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="BottomAxisTitle" id="282.BottomAxisTitle" number_of_elements="1">
+        <Element index="0" value="x"/>
+      </Property>
+      <Property name="BottomAxisTitleBold" id="282.BottomAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.BottomAxisTitleBold.bool"/>
+      </Property>
+      <Property name="BottomAxisTitleColor" id="282.BottomAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.BottomAxisTitleColor.range"/>
+      </Property>
+      <Property name="BottomAxisTitleFontFamily" id="282.BottomAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.BottomAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisTitleFontFile" id="282.BottomAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="BottomAxisTitleFontSize" id="282.BottomAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="BottomAxisTitleItalic" id="282.BottomAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="BottomAxisUseCustomLabels" id="282.BottomAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="BottomAxisUseCustomRange" id="282.BottomAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.BottomAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="CacheKey" id="282.CacheKey" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="282.CacheKey.range"/>
+      </Property>
+      <Property name="ChartTitle" id="282.ChartTitle" number_of_elements="1">
+        <Element index="0" value="Actual values (y = 0.5; 10 x 10)"/>
+      </Property>
+      <Property name="ChartTitleAlignment" id="282.ChartTitleAlignment" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="enum" id="282.ChartTitleAlignment.enum">
+          <Entry value="0" text="Left"/>
+          <Entry value="1" text="Center"/>
+          <Entry value="2" text="Right"/>
+        </Domain>
+      </Property>
+      <Property name="ChartTitleBold" id="282.ChartTitleBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.ChartTitleBold.bool"/>
+      </Property>
+      <Property name="ChartTitleColor" id="282.ChartTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.ChartTitleColor.range"/>
+      </Property>
+      <Property name="ChartTitleFontFamily" id="282.ChartTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.ChartTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="ChartTitleFontFile" id="282.ChartTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="ChartTitleFontSize" id="282.ChartTitleFontSize" number_of_elements="1">
+        <Element index="0" value="18"/>
+      </Property>
+      <Property name="ChartTitleItalic" id="282.ChartTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.ChartTitleItalic.bool"/>
+      </Property>
+      <Property name="HideTimeMarker" id="282.HideTimeMarker" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.HideTimeMarker.bool"/>
+      </Property>
+      <Property name="LeftAxisColor" id="282.LeftAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.LeftAxisColor.range"/>
+      </Property>
+      <Property name="LeftAxisGridColor" id="282.LeftAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="282.LeftAxisGridColor.range"/>
+      </Property>
+      <Property name="LeftAxisLabelBold" id="282.LeftAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisLabelBold.bool"/>
+      </Property>
+      <Property name="LeftAxisLabelColor" id="282.LeftAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.LeftAxisLabelColor.range"/>
+      </Property>
+      <Property name="LeftAxisLabelFontFamily" id="282.LeftAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.LeftAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisLabelFontFile" id="282.LeftAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LeftAxisLabelFontSize" id="282.LeftAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="LeftAxisLabelItalic" id="282.LeftAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="LeftAxisLabelNotation" id="282.LeftAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="282.LeftAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisLabelPrecision" id="282.LeftAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="282.LeftAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="LeftAxisLabels" id="282.LeftAxisLabels"/>
+      <Property name="LeftAxisLogScale" id="282.LeftAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisLogScale.bool"/>
+      </Property>
+      <Property name="LeftAxisRangeMaximum" id="282.LeftAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="105"/>
+      </Property>
+      <Property name="LeftAxisRangeMinimum" id="282.LeftAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="-5"/>
+      </Property>
+      <Property name="LeftAxisTitle" id="282.LeftAxisTitle" number_of_elements="1">
+        <Element index="0" value="u"/>
+      </Property>
+      <Property name="LeftAxisTitleBold" id="282.LeftAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.LeftAxisTitleBold.bool"/>
+      </Property>
+      <Property name="LeftAxisTitleColor" id="282.LeftAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.LeftAxisTitleColor.range"/>
+      </Property>
+      <Property name="LeftAxisTitleFontFamily" id="282.LeftAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.LeftAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisTitleFontFile" id="282.LeftAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LeftAxisTitleFontSize" id="282.LeftAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="LeftAxisTitleItalic" id="282.LeftAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="LeftAxisUseCustomLabels" id="282.LeftAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="LeftAxisUseCustomRange" id="282.LeftAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LeftAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="LegendBold" id="282.LegendBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LegendBold.bool"/>
+      </Property>
+      <Property name="LegendFontFamily" id="282.LegendFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.LegendFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LegendFontFile" id="282.LegendFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LegendFontSize" id="282.LegendFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="LegendItalic" id="282.LegendItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.LegendItalic.bool"/>
+      </Property>
+      <Property name="LegendLocation" id="282.LegendLocation" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="enum" id="282.LegendLocation.enum">
+          <Entry value="0" text="TopLeft"/>
+          <Entry value="1" text="TopRight"/>
+          <Entry value="2" text="BottomRight"/>
+          <Entry value="3" text="BottomLeft"/>
+          <Entry value="4" text="Left"/>
+          <Entry value="5" text="Top"/>
+          <Entry value="6" text="Right"/>
+          <Entry value="7" text="Bottom"/>
+          <Entry value="8" text="Custom"/>
+        </Domain>
+      </Property>
+      <Property name="LegendPosition" id="282.LegendPosition" number_of_elements="2">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+      </Property>
+      <Property name="LegendSymbolWidth" id="282.LegendSymbolWidth" number_of_elements="1">
+        <Element index="0" value="25"/>
+      </Property>
+      <Property name="PPI" id="282.PPI" number_of_elements="1">
+        <Element index="0" value="72"/>
+      </Property>
+      <Property name="Representations" id="282.Representations" number_of_elements="2">
+        <Proxy value="367"/>
+        <Proxy value="459"/>
+      </Property>
+      <Property name="RightAxisColor" id="282.RightAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.RightAxisColor.range"/>
+      </Property>
+      <Property name="RightAxisGridColor" id="282.RightAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="282.RightAxisGridColor.range"/>
+      </Property>
+      <Property name="RightAxisLabelBold" id="282.RightAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisLabelBold.bool"/>
+      </Property>
+      <Property name="RightAxisLabelColor" id="282.RightAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.RightAxisLabelColor.range"/>
+      </Property>
+      <Property name="RightAxisLabelFontFamily" id="282.RightAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.RightAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisLabelFontFile" id="282.RightAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisLabelFontSize" id="282.RightAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="RightAxisLabelItalic" id="282.RightAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="RightAxisLabelNotation" id="282.RightAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="282.RightAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisLabelPrecision" id="282.RightAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="282.RightAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="RightAxisLabels" id="282.RightAxisLabels"/>
+      <Property name="RightAxisLogScale" id="282.RightAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisLogScale.bool"/>
+      </Property>
+      <Property name="RightAxisRangeMaximum" id="282.RightAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="6.66"/>
+      </Property>
+      <Property name="RightAxisRangeMinimum" id="282.RightAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="RightAxisTitle" id="282.RightAxisTitle" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisTitleBold" id="282.RightAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.RightAxisTitleBold.bool"/>
+      </Property>
+      <Property name="RightAxisTitleColor" id="282.RightAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.RightAxisTitleColor.range"/>
+      </Property>
+      <Property name="RightAxisTitleFontFamily" id="282.RightAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.RightAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisTitleFontFile" id="282.RightAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisTitleFontSize" id="282.RightAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="RightAxisTitleItalic" id="282.RightAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="RightAxisUseCustomLabels" id="282.RightAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="RightAxisUseCustomRange" id="282.RightAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.RightAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="ShowBottomAxisGrid" id="282.ShowBottomAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowBottomAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowBottomAxisLabels" id="282.ShowBottomAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowBottomAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowLeftAxisGrid" id="282.ShowLeftAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowLeftAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowLeftAxisLabels" id="282.ShowLeftAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowLeftAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowLegend" id="282.ShowLegend" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowLegend.bool"/>
+      </Property>
+      <Property name="ShowRightAxisGrid" id="282.ShowRightAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowRightAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowRightAxisLabels" id="282.ShowRightAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowRightAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowTopAxisGrid" id="282.ShowTopAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowTopAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowTopAxisLabels" id="282.ShowTopAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.ShowTopAxisLabels.bool"/>
+      </Property>
+      <Property name="SortByXAxis" id="282.SortByXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.SortByXAxis.bool"/>
+      </Property>
+      <Property name="TooltipLabelFormat" id="282.TooltipLabelFormat" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TooltipNotation" id="282.TooltipNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="282.TooltipNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="TooltipPrecision" id="282.TooltipPrecision" number_of_elements="1">
+        <Element index="0" value="6"/>
+        <Domain name="range" id="282.TooltipPrecision.range"/>
+      </Property>
+      <Property name="TopAxisColor" id="282.TopAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.TopAxisColor.range"/>
+      </Property>
+      <Property name="TopAxisGridColor" id="282.TopAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="282.TopAxisGridColor.range"/>
+      </Property>
+      <Property name="TopAxisLabelBold" id="282.TopAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisLabelBold.bool"/>
+      </Property>
+      <Property name="TopAxisLabelColor" id="282.TopAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.TopAxisLabelColor.range"/>
+      </Property>
+      <Property name="TopAxisLabelFontFamily" id="282.TopAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.TopAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisLabelFontFile" id="282.TopAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisLabelFontSize" id="282.TopAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="TopAxisLabelItalic" id="282.TopAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="TopAxisLabelNotation" id="282.TopAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="282.TopAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisLabelPrecision" id="282.TopAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="282.TopAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="TopAxisLabels" id="282.TopAxisLabels"/>
+      <Property name="TopAxisLogScale" id="282.TopAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisLogScale.bool"/>
+      </Property>
+      <Property name="TopAxisRangeMaximum" id="282.TopAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="6.66"/>
+      </Property>
+      <Property name="TopAxisRangeMinimum" id="282.TopAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="TopAxisTitle" id="282.TopAxisTitle" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisTitleBold" id="282.TopAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="282.TopAxisTitleBold.bool"/>
+      </Property>
+      <Property name="TopAxisTitleColor" id="282.TopAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="282.TopAxisTitleColor.range"/>
+      </Property>
+      <Property name="TopAxisTitleFontFamily" id="282.TopAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="282.TopAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisTitleFontFile" id="282.TopAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisTitleFontSize" id="282.TopAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="TopAxisTitleItalic" id="282.TopAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="TopAxisUseCustomLabels" id="282.TopAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="TopAxisUseCustomRange" id="282.TopAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.TopAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="UseCache" id="282.UseCache" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="282.UseCache.bool"/>
+      </Property>
+      <Property name="ViewSize" id="282.ViewSize" number_of_elements="2">
+        <Element index="0" value="900"/>
+        <Element index="1" value="900"/>
+      </Property>
+      <Property name="ViewTime" id="282.ViewTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="282.ViewTime.range"/>
+      </Property>
+    </Proxy>
+    <Proxy group="views" type="XYChartView" id="284" servers="21">
+      <Property name="BottomAxisColor" id="284.BottomAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.BottomAxisColor.range"/>
+      </Property>
+      <Property name="BottomAxisGridColor" id="284.BottomAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="284.BottomAxisGridColor.range"/>
+      </Property>
+      <Property name="BottomAxisLabelBold" id="284.BottomAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisLabelBold.bool"/>
+      </Property>
+      <Property name="BottomAxisLabelColor" id="284.BottomAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.BottomAxisLabelColor.range"/>
+      </Property>
+      <Property name="BottomAxisLabelFontFamily" id="284.BottomAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.BottomAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisLabelFontFile" id="284.BottomAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="BottomAxisLabelFontSize" id="284.BottomAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="BottomAxisLabelItalic" id="284.BottomAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="BottomAxisLabelNotation" id="284.BottomAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="284.BottomAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisLabelPrecision" id="284.BottomAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="284.BottomAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="BottomAxisLabels" id="284.BottomAxisLabels"/>
+      <Property name="BottomAxisLogScale" id="284.BottomAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisLogScale.bool"/>
+      </Property>
+      <Property name="BottomAxisRangeMaximum" id="284.BottomAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="BottomAxisRangeMinimum" id="284.BottomAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="BottomAxisTitle" id="284.BottomAxisTitle" number_of_elements="1">
+        <Element index="0" value="x"/>
+      </Property>
+      <Property name="BottomAxisTitleBold" id="284.BottomAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.BottomAxisTitleBold.bool"/>
+      </Property>
+      <Property name="BottomAxisTitleColor" id="284.BottomAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.BottomAxisTitleColor.range"/>
+      </Property>
+      <Property name="BottomAxisTitleFontFamily" id="284.BottomAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.BottomAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="BottomAxisTitleFontFile" id="284.BottomAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="BottomAxisTitleFontSize" id="284.BottomAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="BottomAxisTitleItalic" id="284.BottomAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="BottomAxisUseCustomLabels" id="284.BottomAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="BottomAxisUseCustomRange" id="284.BottomAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.BottomAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="CacheKey" id="284.CacheKey" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="284.CacheKey.range"/>
+      </Property>
+      <Property name="ChartTitle" id="284.ChartTitle" number_of_elements="1">
+        <Element index="0" value="After removing shift (y = 0.5; 10 x 10)"/>
+      </Property>
+      <Property name="ChartTitleAlignment" id="284.ChartTitleAlignment" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="enum" id="284.ChartTitleAlignment.enum">
+          <Entry value="0" text="Left"/>
+          <Entry value="1" text="Center"/>
+          <Entry value="2" text="Right"/>
+        </Domain>
+      </Property>
+      <Property name="ChartTitleBold" id="284.ChartTitleBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.ChartTitleBold.bool"/>
+      </Property>
+      <Property name="ChartTitleColor" id="284.ChartTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.ChartTitleColor.range"/>
+      </Property>
+      <Property name="ChartTitleFontFamily" id="284.ChartTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.ChartTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="ChartTitleFontFile" id="284.ChartTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="ChartTitleFontSize" id="284.ChartTitleFontSize" number_of_elements="1">
+        <Element index="0" value="18"/>
+      </Property>
+      <Property name="ChartTitleItalic" id="284.ChartTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.ChartTitleItalic.bool"/>
+      </Property>
+      <Property name="HideTimeMarker" id="284.HideTimeMarker" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.HideTimeMarker.bool"/>
+      </Property>
+      <Property name="LeftAxisColor" id="284.LeftAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.LeftAxisColor.range"/>
+      </Property>
+      <Property name="LeftAxisGridColor" id="284.LeftAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="284.LeftAxisGridColor.range"/>
+      </Property>
+      <Property name="LeftAxisLabelBold" id="284.LeftAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisLabelBold.bool"/>
+      </Property>
+      <Property name="LeftAxisLabelColor" id="284.LeftAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.LeftAxisLabelColor.range"/>
+      </Property>
+      <Property name="LeftAxisLabelFontFamily" id="284.LeftAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.LeftAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisLabelFontFile" id="284.LeftAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LeftAxisLabelFontSize" id="284.LeftAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="LeftAxisLabelItalic" id="284.LeftAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="LeftAxisLabelNotation" id="284.LeftAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="284.LeftAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisLabelPrecision" id="284.LeftAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="284.LeftAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="LeftAxisLabels" id="284.LeftAxisLabels"/>
+      <Property name="LeftAxisLogScale" id="284.LeftAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisLogScale.bool"/>
+      </Property>
+      <Property name="LeftAxisRangeMaximum" id="284.LeftAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="1"/>
+      </Property>
+      <Property name="LeftAxisRangeMinimum" id="284.LeftAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="-1"/>
+      </Property>
+      <Property name="LeftAxisTitle" id="284.LeftAxisTitle" number_of_elements="1">
+        <Element index="0" value="u"/>
+      </Property>
+      <Property name="LeftAxisTitleBold" id="284.LeftAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.LeftAxisTitleBold.bool"/>
+      </Property>
+      <Property name="LeftAxisTitleColor" id="284.LeftAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.LeftAxisTitleColor.range"/>
+      </Property>
+      <Property name="LeftAxisTitleFontFamily" id="284.LeftAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.LeftAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LeftAxisTitleFontFile" id="284.LeftAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LeftAxisTitleFontSize" id="284.LeftAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="LeftAxisTitleItalic" id="284.LeftAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="LeftAxisUseCustomLabels" id="284.LeftAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="LeftAxisUseCustomRange" id="284.LeftAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LeftAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="LegendBold" id="284.LegendBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LegendBold.bool"/>
+      </Property>
+      <Property name="LegendFontFamily" id="284.LegendFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.LegendFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="LegendFontFile" id="284.LegendFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="LegendFontSize" id="284.LegendFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="LegendItalic" id="284.LegendItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.LegendItalic.bool"/>
+      </Property>
+      <Property name="LegendLocation" id="284.LegendLocation" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="enum" id="284.LegendLocation.enum">
+          <Entry value="0" text="TopLeft"/>
+          <Entry value="1" text="TopRight"/>
+          <Entry value="2" text="BottomRight"/>
+          <Entry value="3" text="BottomLeft"/>
+          <Entry value="4" text="Left"/>
+          <Entry value="5" text="Top"/>
+          <Entry value="6" text="Right"/>
+          <Entry value="7" text="Bottom"/>
+          <Entry value="8" text="Custom"/>
+        </Domain>
+      </Property>
+      <Property name="LegendPosition" id="284.LegendPosition" number_of_elements="2">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+      </Property>
+      <Property name="LegendSymbolWidth" id="284.LegendSymbolWidth" number_of_elements="1">
+        <Element index="0" value="25"/>
+      </Property>
+      <Property name="PPI" id="284.PPI" number_of_elements="1">
+        <Element index="0" value="72"/>
+      </Property>
+      <Property name="Representations" id="284.Representations" number_of_elements="2">
+        <Proxy value="400"/>
+        <Proxy value="504"/>
+      </Property>
+      <Property name="RightAxisColor" id="284.RightAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.RightAxisColor.range"/>
+      </Property>
+      <Property name="RightAxisGridColor" id="284.RightAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="284.RightAxisGridColor.range"/>
+      </Property>
+      <Property name="RightAxisLabelBold" id="284.RightAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisLabelBold.bool"/>
+      </Property>
+      <Property name="RightAxisLabelColor" id="284.RightAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.RightAxisLabelColor.range"/>
+      </Property>
+      <Property name="RightAxisLabelFontFamily" id="284.RightAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.RightAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisLabelFontFile" id="284.RightAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisLabelFontSize" id="284.RightAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="RightAxisLabelItalic" id="284.RightAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="RightAxisLabelNotation" id="284.RightAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="284.RightAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisLabelPrecision" id="284.RightAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="284.RightAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="RightAxisLabels" id="284.RightAxisLabels"/>
+      <Property name="RightAxisLogScale" id="284.RightAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisLogScale.bool"/>
+      </Property>
+      <Property name="RightAxisRangeMaximum" id="284.RightAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="6.66"/>
+      </Property>
+      <Property name="RightAxisRangeMinimum" id="284.RightAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="RightAxisTitle" id="284.RightAxisTitle" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisTitleBold" id="284.RightAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.RightAxisTitleBold.bool"/>
+      </Property>
+      <Property name="RightAxisTitleColor" id="284.RightAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.RightAxisTitleColor.range"/>
+      </Property>
+      <Property name="RightAxisTitleFontFamily" id="284.RightAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.RightAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="RightAxisTitleFontFile" id="284.RightAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="RightAxisTitleFontSize" id="284.RightAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="RightAxisTitleItalic" id="284.RightAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="RightAxisUseCustomLabels" id="284.RightAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="RightAxisUseCustomRange" id="284.RightAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.RightAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="ShowBottomAxisGrid" id="284.ShowBottomAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowBottomAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowBottomAxisLabels" id="284.ShowBottomAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowBottomAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowLeftAxisGrid" id="284.ShowLeftAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowLeftAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowLeftAxisLabels" id="284.ShowLeftAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowLeftAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowLegend" id="284.ShowLegend" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowLegend.bool"/>
+      </Property>
+      <Property name="ShowRightAxisGrid" id="284.ShowRightAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowRightAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowRightAxisLabels" id="284.ShowRightAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowRightAxisLabels.bool"/>
+      </Property>
+      <Property name="ShowTopAxisGrid" id="284.ShowTopAxisGrid" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowTopAxisGrid.bool"/>
+      </Property>
+      <Property name="ShowTopAxisLabels" id="284.ShowTopAxisLabels" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.ShowTopAxisLabels.bool"/>
+      </Property>
+      <Property name="SortByXAxis" id="284.SortByXAxis" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.SortByXAxis.bool"/>
+      </Property>
+      <Property name="TooltipLabelFormat" id="284.TooltipLabelFormat" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TooltipNotation" id="284.TooltipNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="284.TooltipNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="TooltipPrecision" id="284.TooltipPrecision" number_of_elements="1">
+        <Element index="0" value="6"/>
+        <Domain name="range" id="284.TooltipPrecision.range"/>
+      </Property>
+      <Property name="TopAxisColor" id="284.TopAxisColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.TopAxisColor.range"/>
+      </Property>
+      <Property name="TopAxisGridColor" id="284.TopAxisGridColor" number_of_elements="3">
+        <Element index="0" value="0.95"/>
+        <Element index="1" value="0.95"/>
+        <Element index="2" value="0.95"/>
+        <Domain name="range" id="284.TopAxisGridColor.range"/>
+      </Property>
+      <Property name="TopAxisLabelBold" id="284.TopAxisLabelBold" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisLabelBold.bool"/>
+      </Property>
+      <Property name="TopAxisLabelColor" id="284.TopAxisLabelColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.TopAxisLabelColor.range"/>
+      </Property>
+      <Property name="TopAxisLabelFontFamily" id="284.TopAxisLabelFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.TopAxisLabelFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisLabelFontFile" id="284.TopAxisLabelFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisLabelFontSize" id="284.TopAxisLabelFontSize" number_of_elements="1">
+        <Element index="0" value="12"/>
+      </Property>
+      <Property name="TopAxisLabelItalic" id="284.TopAxisLabelItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisLabelItalic.bool"/>
+      </Property>
+      <Property name="TopAxisLabelNotation" id="284.TopAxisLabelNotation" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="enum" id="284.TopAxisLabelNotation.enum">
+          <Entry value="0" text="Mixed"/>
+          <Entry value="1" text="Scientific"/>
+          <Entry value="2" text="Fixed"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisLabelPrecision" id="284.TopAxisLabelPrecision" number_of_elements="1">
+        <Element index="0" value="2"/>
+        <Domain name="range" id="284.TopAxisLabelPrecision.range"/>
+      </Property>
+      <Property name="TopAxisLabels" id="284.TopAxisLabels"/>
+      <Property name="TopAxisLogScale" id="284.TopAxisLogScale" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisLogScale.bool"/>
+      </Property>
+      <Property name="TopAxisRangeMaximum" id="284.TopAxisRangeMaximum" number_of_elements="1">
+        <Element index="0" value="6.66"/>
+      </Property>
+      <Property name="TopAxisRangeMinimum" id="284.TopAxisRangeMinimum" number_of_elements="1">
+        <Element index="0" value="0"/>
+      </Property>
+      <Property name="TopAxisTitle" id="284.TopAxisTitle" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisTitleBold" id="284.TopAxisTitleBold" number_of_elements="1">
+        <Element index="0" value="1"/>
+        <Domain name="bool" id="284.TopAxisTitleBold.bool"/>
+      </Property>
+      <Property name="TopAxisTitleColor" id="284.TopAxisTitleColor" number_of_elements="3">
+        <Element index="0" value="0"/>
+        <Element index="1" value="0"/>
+        <Element index="2" value="0"/>
+        <Domain name="range" id="284.TopAxisTitleColor.range"/>
+      </Property>
+      <Property name="TopAxisTitleFontFamily" id="284.TopAxisTitleFontFamily" number_of_elements="1">
+        <Element index="0" value="Arial"/>
+        <Domain name="list" id="284.TopAxisTitleFontFamily.list">
+          <String text="Arial"/>
+          <String text="Courier"/>
+          <String text="Times"/>
+          <String text="File"/>
+        </Domain>
+      </Property>
+      <Property name="TopAxisTitleFontFile" id="284.TopAxisTitleFontFile" number_of_elements="1">
+        <Element index="0" value=""/>
+      </Property>
+      <Property name="TopAxisTitleFontSize" id="284.TopAxisTitleFontSize" number_of_elements="1">
+        <Element index="0" value="14"/>
+      </Property>
+      <Property name="TopAxisTitleItalic" id="284.TopAxisTitleItalic" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisTitleItalic.bool"/>
+      </Property>
+      <Property name="TopAxisUseCustomLabels" id="284.TopAxisUseCustomLabels" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisUseCustomLabels.bool"/>
+      </Property>
+      <Property name="TopAxisUseCustomRange" id="284.TopAxisUseCustomRange" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.TopAxisUseCustomRange.bool"/>
+      </Property>
+      <Property name="UseCache" id="284.UseCache" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="bool" id="284.UseCache.bool"/>
+      </Property>
+      <Property name="ViewSize" id="284.ViewSize" number_of_elements="2">
+        <Element index="0" value="899"/>
+        <Element index="1" value="900"/>
+      </Property>
+      <Property name="ViewTime" id="284.ViewTime" number_of_elements="1">
+        <Element index="0" value="0"/>
+        <Domain name="range" id="284.ViewTime.range"/>
+      </Property>
+    </Proxy>
+    <ProxyCollection name="animation">
+      <Item id="263" name="AnimationScene1"/>
+      <Item id="265" name="TimeAnimationCue1"/>
+    </ProxyCollection>
+    <ProxyCollection name="layouts">
+      <Item id="279" name="Neumann profiles 10 x 10"/>
+    </ProxyCollection>
+    <ProxyCollection name="materiallibrary">
+      <Item id="261" name="MaterialLibrary1"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.297">
+      <Item id="309" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.321">
+      <Item id="332" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.344">
+      <Item id="355" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.412">
+      <Item id="423" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.424">
+      <Item id="435" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.436">
+      <Item id="447" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="pq_helper_proxies.481">
+      <Item id="492" name="RepresentationAnimationHelper"/>
+    </ProxyCollection>
+    <ProxyCollection name="representations">
+      <Item id="367" name="XYChartRepresentation1" logname="XYChartRepresentation1"/>
+      <Item id="400" name="XYChartRepresentation2" logname="XYChartRepresentation2"/>
+      <Item id="459" name="XYChartRepresentation3" logname="XYChartRepresentation3"/>
+      <Item id="504" name="XYChartRepresentation4" logname="XYChartRepresentation4"/>
+    </ProxyCollection>
+    <ProxyCollection name="settings">
+      <Item id="267" name="ColorPalette"/>
+    </ProxyCollection>
+    <ProxyCollection name="sources">
+      <Item id="321" name="Cell Data to Point Data 0" logname="Cell Data to Point Data 0"/>
+      <Item id="424" name="Cell Data to Point Data 100" logname="Cell Data to Point Data 100"/>
+      <Item id="344" name="Section y=0.5, initial 0" logname="Section y=0.5, initial 0"/>
+      <Item id="436" name="Section y=0.5, initial 100" logname="Section y=0.5, initial 100"/>
+      <Item id="481" name="Subtract 100" logname="Subtract 100"/>
+      <Item id="297" name="poisson2_fvm_neumann_initial0_n=10.vtk" logname="poisson2_fvm_neumann_initial0_n=10.vtk"/>
+      <Item id="412" name="poisson2_fvm_neumann_initial100_n=10.vtk" logname="poisson2_fvm_neumann_initial100_n=10.vtk"/>
+    </ProxyCollection>
+    <ProxyCollection name="timekeeper">
+      <Item id="256" name="TimeKeeper1"/>
+    </ProxyCollection>
+    <ProxyCollection name="views">
+      <Item id="282" name="LineChartView1" logname="LineChartView1"/>
+      <Item id="284" name="LineChartView2" logname="LineChartView2"/>
+    </ProxyCollection>
+    <CustomProxyDefinitions/>
+    <Links/>
+    <Settings>
+      <SettingsProxy group="settings" type="ColorPalette">
+        <Links>
+          <Property source_property="SelectionColor" target_id="367" target_property="Color" unlink_if_modified="1"/>
+          <Property source_property="SelectionColor" target_id="400" target_property="Color" unlink_if_modified="1"/>
+          <Property source_property="SelectionColor" target_id="459" target_property="Color" unlink_if_modified="1"/>
+          <Property source_property="SelectionColor" target_id="504" target_property="Color" unlink_if_modified="1"/>
+        </Links>
+      </SettingsProxy>
+      <SettingsProxy group="settings" type="GeneralSettings">
+        <Links>
+          <Property source_property="ScreenPixelsPerInch" target_id="282" target_property="PPI" unlink_if_modified="0"/>
+          <Property source_property="ScreenPixelsPerInch" target_id="284" target_property="PPI" unlink_if_modified="0"/>
+        </Links>
+      </SettingsProxy>
+      <SettingsProxy group="settings" type="IOSettings">
+        <Links/>
+      </SettingsProxy>
+      <SettingsProxy group="settings" type="RenderViewInteractionSettings">
+        <Links/>
+      </SettingsProxy>
+      <SettingsProxy group="settings" type="RenderViewSettings">
+        <Links/>
+      </SettingsProxy>
+      <SettingsProxy group="settings" type="RepresentedArrayListSettings">
+        <Links/>
+      </SettingsProxy>
+    </Settings>
+  </ServerManagerState>
+</GenericParaViewApplication>
