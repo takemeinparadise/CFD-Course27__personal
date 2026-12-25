@@ -1,0 +1,19 @@
+Filters: [transport1-fvm-explicit],[transport1-fvm-theta]
+Randomness seeded to: 3671788494
+
+--- cfd_test [transport1-fvm-explicit] --- 
+Upwind norm2 = 0.112261
+norm2 = 0.033989
+
+--- cfd_test [transport1-fvm-theta] --- 
+Explicit/Minmod, theta = 0, norm1 = 0.0162563, norm2 = 0.033989
+Implicit/Upwind, theta = 1, norm1 = 0.0785572, norm2 = 0.126286
+Crank-Nicolson/Minmod, theta = 0.5, norm1 = 0.0221053, norm2 = 0.0426224
+Explicit/Upwind, theta = 0, norm1 = 0.0695631, norm2 = 0.112261
+Crank-Nicolson/Upwind, theta = 0.5, norm1 = 0.0741579, norm2 = 0.11953
+Explicit/Superbee, norm1 = 0.022842, norm2 = 0.0421717
+Crank-Nicolson/Central, theta = 0.5, norm1 = 0.0186577, norm2 = 0.034046
+===============================================================================
+All tests passed (16 assertions in 2 test cases)
+
+DONE

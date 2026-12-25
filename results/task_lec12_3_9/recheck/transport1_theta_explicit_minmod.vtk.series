@@ -1,0 +1,14 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    {"name": "transport1_theta_explicit_minmod/000.0000.vtk", "time": 0},
+    {"name": "transport1_theta_explicit_minmod/000.0500.vtk", "time": 0.05},
+    {"name": "transport1_theta_explicit_minmod/000.1000.vtk", "time": 0.1},
+    {"name": "transport1_theta_explicit_minmod/000.1500.vtk", "time": 0.15},
+    {"name": "transport1_theta_explicit_minmod/000.2000.vtk", "time": 0.2},
+    {"name": "transport1_theta_explicit_minmod/000.2500.vtk", "time": 0.25},
+    {"name": "transport1_theta_explicit_minmod/000.3000.vtk", "time": 0.3},
+    {"name": "transport1_theta_explicit_minmod/000.3500.vtk", "time": 0.35},
+    {"name": "transport1_theta_explicit_minmod/000.4000.vtk", "time": 0.4}
+  ]
+}

@@ -1,0 +1,58 @@
+Filters: [transport1-fvm-convergence]
+Randomness seeded to: 1919359868
+
+--- cfd_test [transport1-fvm-convergence] --- 
+Explicit/Upwind, N = 10, norm1 = 0.172273, norm2 = 0.22285
+Explicit/Minmod, N = 10, norm1 = 0.134633, norm2 = 0.183399
+Explicit/Superbee, N = 10, norm1 = 0.100372, norm2 = 0.145923
+Crank-Nicolson/Central, N = 10, norm1 = 0.153593, norm2 = 0.21709
+Crank-Nicolson/Minmod, N = 10, norm1 = 0.134727, norm2 = 0.183525
+Explicit/Upwind, N = 20, norm1 = 0.124867, norm2 = 0.182457
+Explicit/Minmod, N = 20, norm1 = 0.0671626, norm2 = 0.117374
+Explicit/Superbee, N = 20, norm1 = 0.0348487, norm2 = 0.0650949
+Crank-Nicolson/Central, N = 20, norm1 = 0.0927813, norm2 = 0.142933
+Crank-Nicolson/Minmod, N = 20, norm1 = 0.0673606, norm2 = 0.117655
+Explicit/Upwind, N = 50, norm1 = 0.0739383, norm2 = 0.119181
+Explicit/Minmod, N = 50, norm1 = 0.0217636, norm2 = 0.0421306
+Explicit/Superbee, N = 50, norm1 = 0.0123959, norm2 = 0.021877
+Crank-Nicolson/Central, N = 50, norm1 = 0.0186915, norm2 = 0.0341067
+Crank-Nicolson/Minmod, N = 50, norm1 = 0.022112, norm2 = 0.0426351
+Explicit/Upwind, N = 100, norm1 = 0.0455896, norm2 = 0.0769337
+Explicit/Minmod, N = 100, norm1 = 0.00702004, norm2 = 0.0164276
+Explicit/Superbee, N = 100, norm1 = 0.00460799, norm2 = 0.00812639
+Crank-Nicolson/Central, N = 100, norm1 = 0.00467309, norm2 = 0.00877768
+Crank-Nicolson/Minmod, N = 100, norm1 = 0.00723583, norm2 = 0.0167587
+Explicit/Upwind, N = 200, norm1 = 0.0259452, norm2 = 0.045239
+Explicit/Minmod, N = 200, norm1 = 0.00255173, norm2 = 0.00643343
+Explicit/Superbee, N = 200, norm1 = 0.00203922, norm2 = 0.00424355
+Crank-Nicolson/Central, N = 200, norm1 = 0.00119007, norm2 = 0.00222946
+Crank-Nicolson/Minmod, N = 200, norm1 = 0.00252606, norm2 = 0.00641185
+Explicit/Upwind, N = 500, norm1 = 0.0111327, norm2 = 0.019925
+Explicit/Minmod, N = 500, norm1 = 0.00081764, norm2 = 0.00187587
+Explicit/Superbee, N = 500, norm1 = 0.000766649, norm2 = 0.00220976
+Crank-Nicolson/Central, N = 500, norm1 = 0.000199511, norm2 = 0.000372745
+Crank-Nicolson/Minmod, N = 500, norm1 = 0.000476029, norm2 = 0.0014445
+Explicit/Upwind, N = 1000, norm1 = 0.00548005, norm2 = 0.00990981
+Explicit/Minmod, N = 1000, norm1 = 0.000639487, norm2 = 0.00130497
+Explicit/Superbee, N = 1000, norm1 = 0.000754408, norm2 = 0.00224386
+Crank-Nicolson/Central, N = 1000, norm1 = 5.35917e-05, norm2 = 0.000100044
+Crank-Nicolson/Minmod, N = 1000, norm1 = 0.000129763, norm2 = 0.000458579
+Explicit/Upwind, N = 2000, norm1 = 0.00249219, norm2 = 0.00452385
+Explicit/Minmod, N = 2000, norm1 = 0.000617032, norm2 = 0.00122696
+Explicit/Superbee, N = 2000, norm1 = 0.000870273, norm2 = 0.00222269
+Crank-Nicolson/Central, N = 2000, norm1 = 1.53316e-05, norm2 = 2.85989e-05
+Crank-Nicolson/Minmod, N = 2000, norm1 = 3.50858e-05, norm2 = 0.000145433
+Explicit/Upwind, N = 5000, norm1 = 0.000645244, norm2 = 0.00116046
+Explicit/Minmod, N = 5000, norm1 = 0.000614413, norm2 = 0.00120824
+Explicit/Superbee, N = 5000, norm1 = 0.00062646, norm2 = 0.00135534
+Crank-Nicolson/Central, N = 5000, norm1 = 3.48671e-06, norm2 = 6.50071e-06
+Crank-Nicolson/Minmod, N = 5000, norm1 = 6.04482e-06, norm2 = 3.17677e-05
+Explicit/Upwind, N = 10000, norm1 = 5e-05, norm2 = 0.000125166
+Explicit/Minmod, N = 10000, norm1 = 770.779, norm2 = 16358.7
+Explicit/Superbee, N = 10000, norm1 = 5.48033e+20, norm2 = 9.45266e+21
+Crank-Nicolson/Central, N = 10000, norm1 = 1.39202e-06, norm2 = 2.59619e-06
+Crank-Nicolson/Minmod, N = 10000, norm1 = 1.42448e-06, norm2 = 8.8754e-06
+===============================================================================
+All tests passed (201 assertions in 1 test case)
+
+DONE
