@@ -13,6 +13,14 @@
 #include "utils/tvd_limiter.hpp"
 #include <algorithm>
 
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <filesystem>
+#include <cstdlib>
+#include <fstream>
+#include <iomanip>
+
 using namespace cfd;
 
 namespace {
@@ -364,4 +372,294 @@ TEST_CASE("Buckley-Leverett 1D FVM solver", "[bucklev1-fvm-linear]") {
         std::cout << "norm2 = " << norm2 << std::endl;
         CHECK(norm2 == Approx(0.033591).margin(1e-6));
     }
+}
+
+////////////////////////////////////////////////////////////////////////////////
+// Gravity segregation, homework 3.11
+////////////////////////////////////////////////////////////////////////////////
+namespace {
+
+// The flux has two extrema of |f'(s)|. The zero of f' is at cbrt(m)/(1+cbrt(m)).
+class GravityCaseData : public GravitySegregationData {
+public:
+    GravityCaseData(double m = 1.0, double G = 1.0, Vector g = {-1, 0, 0})
+        : GravitySegregationData(m, G, g) {
+        const double a = std::cbrt(m);
+        const double smax = a / (1.0 + a);
+        peak1_ = golden_section_max_solver([&](double s) { return std::abs(dflux_ds(s)); }, 0.0, smax);
+        peak2_ = golden_section_max_solver([&](double s) { return std::abs(dflux_ds(s)); }, smax, 1.0);
+    }
+    double max_dflux_ds(double s0, double s1) const override {
+        const double lo = std::min(s0, s1), hi = std::max(s0, s1);
+        double a = std::max(std::abs(dflux_ds(lo)), std::abs(dflux_ds(hi)));
+        for (double s : {peak1_, peak2_})
+            if (lo < s && s < hi) a = std::max(a, std::abs(dflux_ds(s)));
+        return a;
+    }
+private:
+    double peak1_, peak2_;
+};
+
+class GravitySolver : public BaseProblem {
+public:
+    GravitySolver(std::shared_ptr<IGrid> grid, double dt, std::shared_ptr<BaseTestData> data, Limiter l)
+        : BaseProblem(grid, dt, data), limiter_(l) {
+        for (size_t face : grid_->internal_faces()) {
+            auto [i, j] = ecol_.tab_face_colloc(face);
+            if (std::abs(un_[face]) > 1e-14)
+                faces_.push_back({face, i, j, ecol_.points[j] - ecol_.points[i]});
+        }
+    }
+
+    double compute_norm1() const {
+        double sum = 0, vol = 0;
+        for (size_t i = 0; i < grid_->n_cells(); ++i) {
+            double v = grid_->cell_volume(i);
+            sum += v * std::abs(s_[i] - test_data_->exact_solution(grid_->cell_center(i), time_));
+            vol += v;
+        }
+        return sum / vol;
+    }
+    double mass() const {
+        double ret = 0;
+        for (size_t i = 0; i < grid_->n_cells(); ++i) ret += grid_->cell_volume(i) * s_[i];
+        return ret;
+    }
+    double mixed_fraction() const {
+        double ret = 0;
+        for (size_t i = 0; i < grid_->n_cells(); ++i) ret += grid_->cell_volume(i) * 4*s_[i]*(1-s_[i]);
+        return ret;
+    }
+    double separation_error() const {
+        double ret = 0;
+        for (size_t i = 0; i < grid_->n_cells(); ++i)
+            ret += grid_->cell_volume(i) * std::abs(s_[i] - (grid_->cell_center(i).x < 0.5 ? 1.0 : 0.0));
+        return ret;
+    }
+    std::pair<double,double> saturation_range() const {
+        auto [lo,hi]=std::minmax_element(s_.begin(),s_.begin()+grid_->n_cells());
+        return {*lo,*hi};
+    }
+    double value(size_t cell) const { return s_[cell]; }
+    void save_numerical(const std::string& path) const {
+        grid_->save_vtk(path);
+        VtkUtils::add_cell_data(s_, "numerical", path, grid_->n_cells());
+    }
+
+private:
+    struct Face { size_t iface, i, j; Vector d; };
+    Limiter limiter_;
+    std::vector<Face> faces_;
+    double phi(double r) const {
+        switch (limiter_) {
+            case Limiter::MINMOD: return limiter<Limiter::MINMOD>(r);
+            case Limiter::VANLEER: return limiter<Limiter::VANLEER>(r);
+            default: return 0;
+        }
+    }
+    std::vector<double> compute_face_fluxes(const std::vector<double>& s) const override {
+        std::vector<Vector> grad;
+        if (limiter_ != Limiter::UPWIND) grad = grad_computer_->compute(s);
+        std::vector<double> ret(grid_->n_faces(), 0.0);
+        for (const auto& face : faces_) {
+            const size_t i = face.i, j = face.j;
+            const double un = un_[face.iface];
+            const double si = s[i], sj = s[j], ds = sj - si;
+            const double fi = test_data_->flux(si), fj = test_data_->flux(sj);
+            if (std::abs(ds) < 1e-14) {
+                ret[face.iface] = un * 0.5*(fi + fj);
+                continue;
+            }
+            const double a = un * (fj-fi)/ds;
+            const double alpha = std::abs(un) * test_data_->max_dflux_ds(si, sj);
+            double pplus = 0, pminus = 0;
+            if (limiter_ != Limiter::UPWIND) {
+                const double s_prev = sj - 2*dot_product(face.d, grad[i]);
+                const double s_next = si + 2*dot_product(face.d, grad[j]);
+                pplus = phi(compute_slope_ratio(s_prev, si, sj));
+                pminus = phi(compute_slope_ratio(s_next, sj, si));
+            }
+            const double nu = 0.5*a*(pminus-pplus) + 0.5*alpha*(2-pplus-pminus);
+            // Equation (2.53): the viscosity term has (sj-si), as in the 1D formula.
+            // Reversed difference in the printed homework is a sign typo for i -> j.
+            ret[face.iface] = un * 0.5*(fi+fj) - 0.5*nu*ds;
+        }
+        return ret; // zero flux at all impermeable boundaries
+    }
+};
+
+const std::array<Limiter,3> grav_limiters = {Limiter::UPWIND, Limiter::MINMOD, Limiter::VANLEER};
+const std::array<const char*,3> grav_names = {"UPWIND","MINMOD","VANLEER"};
+
+void gravity_check(const GravitySolver& w, double mass0) {
+    auto [lo, hi] = w.saturation_range();
+    CHECK(std::isfinite(lo));
+    CHECK(std::isfinite(hi));
+    CHECK(lo >= -1e-9);
+    CHECK(hi <= 1+1e-9);
+    CHECK(std::abs(w.mass()-mass0) < 1e-10);
+}
+
+double gravity_dt(const GravityCaseData& data, size_t n, double G, Vector g, double cfl=0.15) {
+    const double v = vector_abs(g);
+    const double speed = G * (std::abs(g.x)+std::abs(g.y))/v * data.max_dflux_ds(0,1);
+    // choose an integer number of steps per unit time
+    return 1.0 / std::ceil(std::max(1.0, static_cast<double>(n)*speed/cfl));
+}
+
+void gravity_advance(GravitySolver& w, double t) {
+    while (w.current_time() < t - 1e-9) w.step();
+}
+
+void gravity_log(std::ostream& f, const GravitySolver& w) {
+    auto [lo, hi] = w.saturation_range();
+    f << std::setprecision(16) << w.current_time() << ',' << w.mass() << ',' << lo << ',' << hi << ','
+      << w.mixed_fraction() << ',' << w.separation_error() << '\n';
+}
+}
+
+TEST_CASE("Gravity segregation 1D convergence", "[gravity1-fvm-convergence]") {
+    auto data = std::make_shared<GravityCaseData>();
+    std::filesystem::create_directories("point2");
+    std::ofstream csv("point2/convergence.csv");
+    REQUIRE(csv.good());
+    csv << "scheme,N,dt,L1,L2,mass,min,max\n" << std::setprecision(16);
+    const std::vector<size_t> ns={10,20,40,80,160,320,640,1000};
+    for (size_t k=0;k<grav_limiters.size();++k) {
+        double first_l1=0, first_l2=0, last_l1=0, last_l2=0;
+        for (size_t n:ns) {
+            auto grid=std::make_shared<Grid1D>(0,1,n);
+            const double dt=gravity_dt(*data,n,1,{-1,0,0});
+            GravitySolver w(grid,dt,data,grav_limiters[k]);
+            const double m0=w.mass();
+            gravity_advance(w,1.0);
+            gravity_check(w,m0);
+            const double l1=w.compute_norm1(), l2=w.compute_norm2();
+            CHECK(std::isfinite(l1)); CHECK(std::isfinite(l2));
+            if(n==ns.front()){first_l1=l1;first_l2=l2;}
+            last_l1=l1; last_l2=l2;
+            auto [lo,hi]=w.saturation_range();
+            csv << grav_names[k]<<','<<n<<','<<dt<<','<<l1<<','<<l2<<','<<w.mass()<<','<<lo<<','<<hi<<std::endl;
+            w.save_vtk("point2/grav1_"+std::string(grav_names[k])+"_"+std::to_string(n)+".vtk");
+            std::cout << grav_names[k] << " N=" << n << " L1=" << l1 << " L2=" << l2 << std::endl;
+        }
+        CHECK(last_l1<first_l1); CHECK(last_l2<first_l2);
+    }
+}
+
+TEST_CASE("Gravity segregation 1D complete separation", "[gravity1-fvm-separation]") {
+    auto data=std::make_shared<GravityCaseData>();
+    std::filesystem::create_directories("point3");
+    const size_t n=160;
+    const double dt=gravity_dt(*data,n,1,{-1,0,0});
+    for(size_t k=0;k<grav_limiters.size();++k){
+        auto grid=std::make_shared<Grid1D>(0,1,n);
+        GravitySolver w(grid,dt,data,grav_limiters[k]);
+        const double m0=w.mass();
+        const std::string stem="point3/"+std::string(grav_names[k]);
+        std::ofstream csv(stem+".csv");
+        csv << "t,mass,min,max,mixed,separation_error\n";
+        VtkUtils::TimeSeriesWriter writer(stem); writer.set_time_step(dt);
+        const std::vector<double> times={0,0.5,1,2,4,8,16,32,64,128,256};
+        double stop=0;
+        for(double t:times){
+            gravity_advance(w,t);
+            gravity_check(w,m0);
+            gravity_log(csv,w);
+            w.save_numerical(writer.add(w.current_time()));
+            w.save_numerical(stem+"_t"+std::to_string(t)+".vtk");
+            stop=t;
+            if (t>=8 && w.separation_error()<0.005) break;
+        }
+        std::cout<<grav_names[k]<<" separation t="<<stop<<" L1_to_separated="<<w.separation_error()<<" mixed="<<w.mixed_fraction()<<std::endl;
+        CHECK(w.separation_error()<=1.0/static_cast<double>(n));
+    }
+}
+
+TEST_CASE("Gravity segregation regular 2D consistency", "[gravity2-fvm-regular]") {
+    auto data=std::make_shared<GravityCaseData>();
+    std::filesystem::create_directories("point4");
+    const size_t n=100;
+    const double dt=gravity_dt(*data,n,1,{-1,0,0});
+    std::ofstream csv("point4/comparison.csv");
+    csv<<"scheme,t,max_difference,mass1D,mass2D\n"<<std::setprecision(16);
+    for(size_t k=0;k<grav_limiters.size();++k){
+        auto g1=std::make_shared<Grid1D>(0,1,n);
+        auto g2=std::make_shared<RegularGrid2D>(0,1,0,1,n,n);
+        GravitySolver w1(g1,dt,data,grav_limiters[k]),w2(g2,dt,data,grav_limiters[k]);
+        for(double t:{0.,0.5,1.}){
+            gravity_advance(w1,t); gravity_advance(w2,t);
+            double err=0;
+            for(size_t j=0;j<n;++j)
+                for(size_t i=0;i<n;++i)
+                    err=std::max(err,std::abs(w1.value(i)-w2.value(j*n+i)));
+            CHECK(err<1e-9);
+            gravity_check(w1,0.5);gravity_check(w2,0.5);
+            csv<<grav_names[k]<<','<<w1.current_time()<<','<<err<<','<<w1.mass()<<','<<w2.mass()<<std::endl;
+            std::string suf=std::string(grav_names[k])+"_t"+std::to_string(t)+".vtk";
+            w1.save_numerical("point4/1d_"+suf);
+            w2.save_numerical("point4/2d_"+suf);
+        }
+    }
+}
+
+TEST_CASE("Gravity segregation parameter studies", "[gravity2-fvm-parameters]") {
+    struct Case { const char* name; double m,G; Vector g; };
+    const std::vector<Case> cases={
+        {"base",1,1,{-1,0,0}},{"m02",0.2,1,{-1,0,0}},{"m5",5,1,{-1,0,0}},{"m10",10,1,{-1,0,0}},
+        {"G05",1,0.5,{-1,0,0}},{"G2",1,2,{-1,0,0}},
+        {"g15",1,1,{-0.9659258263,-0.2588190451,0}},{"diagonal",1,1,{-1,-1,0}},{"g75",1,1,{-0.2588190451,-0.9659258263,0}},{"vertical",1,1,{0,-1,0}}
+    };
+    std::filesystem::create_directories("point5");
+    const char* only_case = std::getenv("CFD311_CASE");
+    const bool final_only = std::getenv("CFD311_FINAL_ONLY") != nullptr;
+    const char* end_override = std::getenv("CFD311_END_TIME");
+    const double final_time = end_override ? std::stod(end_override) : 10.0;
+    std::ofstream csv(final_only ? (only_case ? std::string(end_override ? "point5/parameters_effective_" : "point5/parameters_t10_")+only_case+".csv" : "point5/parameters_t10.csv") : only_case ? "point5/parameters_"+std::string(only_case)+".csv" : "point5/parameters.csv");
+    csv<<"case,m,G,gx,gy,t,mass,min,max,mixed,separation_error\n"<<std::setprecision(16);
+    const size_t n=100;
+    for(const auto& c:cases){
+        if (only_case && std::string(only_case) != c.name) continue;
+        auto data=std::make_shared<GravityCaseData>(c.m,c.G,c.g);
+        auto grid=std::make_shared<RegularGrid2D>(0,1,0,1,n,n);
+        double dt=gravity_dt(*data,n,c.G,c.g);
+        GravitySolver w(grid,dt,data,Limiter::MINMOD);
+        const auto g=c.g/vector_abs(c.g);
+        std::unique_ptr<VtkUtils::TimeSeriesWriter> writer;
+        if (!final_only) {
+            writer=std::make_unique<VtkUtils::TimeSeriesWriter>("point5/"+std::string(c.name));
+            writer->set_time_step(dt);
+        }
+        for(double t : (final_only ? std::vector<double>{final_time} : std::vector<double>{0.,0.5,1.,2.,4.,8.,10.})){
+            gravity_advance(w,t);gravity_check(w,0.5);
+            csv<<c.name<<','<<c.m<<','<<c.G<<','<<g.x<<','<<g.y<<',';
+            gravity_log(csv,w);csv.flush();
+            if (writer) w.save_numerical(writer->add(w.current_time()));
+            w.save_numerical("point5/"+std::string(c.name)+"_t"+std::to_string(t)+".vtk");
+        }
+        std::cout<<c.name<<" finished, mass="<<w.mass()<<" mixed="<<w.mixed_fraction()<<std::endl;
+    }
+}
+TEST_CASE("Gravity segregation illustrative profiles", "[gravity-fvm-illustrations]") {
+    auto data=std::make_shared<GravityCaseData>();
+    std::filesystem::create_directories("illustrations");
+    const size_t n=160;
+    const double dt0=gravity_dt(*data,n,1,{-1,0,0});
+    const double dt=0.1/std::ceil(0.1/dt0);
+    GravitySolver early(std::make_shared<Grid1D>(0,1,n),dt,data,Limiter::VANLEER);
+    for(double t:{0.1,0.2,0.5}){
+        gravity_advance(early,t);
+        gravity_check(early,0.5);
+        early.save_vtk("illustrations/early_t"+std::to_string(t)+".vtk");
+    }
+    const size_t nx=100;
+    const double d=gravity_dt(*data,nx,1,{-1,0,0});
+    GravitySolver w1(std::make_shared<Grid1D>(0,1,nx),d,data,Limiter::VANLEER);
+    GravitySolver w2(std::make_shared<RegularGrid2D>(0,1,0,1,nx,nx),d,data,Limiter::VANLEER);
+    gravity_advance(w1,1.0); gravity_advance(w2,1.0);
+    gravity_check(w1,0.5); gravity_check(w2,0.5);
+    w1.save_vtk("illustrations/regular_1d_t1.vtk");
+    w2.save_vtk("illustrations/regular_2d_t1.vtk");
+    CHECK(w1.compute_norm1()==Approx(w2.compute_norm1()).margin(1e-10));
+    CHECK(w1.compute_norm2()==Approx(w2.compute_norm2()).margin(1e-10));
 }
