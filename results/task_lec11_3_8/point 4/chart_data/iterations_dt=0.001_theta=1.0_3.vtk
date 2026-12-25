@@ -1,0 +1,24 @@
+# vtk DataFile Version 3.0
+Transport graph
+ASCII
+DATASET POLYDATA
+POINTS 4 double
+20 0 0
+100 0 0
+500 0 0
+1000 0 0
+LINES 1 5
+4 0 1 2 3
+POINT_DATA 4
+SCALARS xval double 1
+LOOKUP_TABLE default
+20
+100
+500
+1000
+SCALARS yval double 1
+LOOKUP_TABLE default
+2
+4
+7
+10
